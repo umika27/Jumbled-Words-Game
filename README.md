@@ -33,9 +33,10 @@ Copy code
 python jumbled_words.py
 ```
 ## Follow the on-screen instructions:
-Type your guess for each jumbled word.
-Use a hint if needed (score penalty applies).
-Progress through Easy → Medium → Hard levels.
+
+-Type your guess for each jumbled word.  
+-Use a hint if needed (score penalty applies).  
+-Progress through Easy → Medium → Hard levels.  
 
 ## 📂 Project Structure
 ```
@@ -48,14 +49,17 @@ Jumbled-Words-Game/
 └── Jumbled_Words_UmikaSood.pdf   # optional project report
 ```
 ## 📖 Documentation
-For full details and sample output, see the project report:
-📄 Jumbled_Words_UmikaSood.pdf
+For full details and sample output, see the project report:  
+
+📄 Jumbled_Words_UmikaSood.pdf   
 
 ## 🙌 Credits
-This project was originally developed as part of my Class XI Computer Science Project (2023–24).
-👩‍💻 Developed by: Umika Sood
+This project was originally developed as part of my Class XI Computer Science Project (2023–24).  
+
+-👩‍💻 Developed by: Umika Sood  
 
 ## 🚧 Future Improvements
-Add a timer for each word (extra challenge)
-Add a leaderboard to track high scores
-Extend the word bank with more categories
+
+-Add a timer for each word (extra challenge)  
+-Add a leaderboard to track high scores  
+-Extend the word bank with more categories  
